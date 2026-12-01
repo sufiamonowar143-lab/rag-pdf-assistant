@@ -35,8 +35,7 @@ with st.sidebar:
     uploaded_file = st.file_uploader("1. Upload a PDF document", type="pdf")
     
     st.divider()
-    
-        model_choice = st.selectbox("2. Choose AI Model", ["nvidia/nemotron-3.5-lightning:free", "meta-llama/llama-3.3-70b-instruct:free", "openrouter/free", "google/gemma-4-26b-a4b-it:free"])
+    model_choice = st.selectbox("2. Choose AI Model", ["nvidia/nemotron-3.5-lightning:free", "meta-llama/llama-3.3-70b-instruct:free", "openrouter/free", "google/gemma-4-26b-a4b-it:free"])
     
     if st.button("Clear Chat History", use_container_width=True):
         if "messages" in st.session_state:
